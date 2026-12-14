@@ -1,0 +1,16 @@
+cafe_project/
+│
+├── app.py
+├── database.db
+├── requirements.txt
+│
+├── static/
+│   └── style.css
+│
+└── templates/
+    ├── base.html
+    ├── index.html
+    ├── cart.html
+    ├── success.html
+    ├── login.html
+    └── admin.html
